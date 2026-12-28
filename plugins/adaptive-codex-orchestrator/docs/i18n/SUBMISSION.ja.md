@@ -5,10 +5,9 @@
 
 レビュー日: **2026-08-29**
 
-状態: **v0.1.0 は Published でリモートカタログ `GLOBAL` / `AVAILABLE` /
-`UNLISTED`、v0.1.1 は未提出の更新候補**。
+状態: **v0.1.1 は Published、v0.1.2 は未提出の更新候補**。
 
-正確な v0.1.0 ページは
+正確な v0.1.1 ページは
 <https://chatgpt.com/plugins/plugins_6a86354985fc8191b33d2795e2851821>です。
 初回公開日は不明で、LISTED 状態は主張しません。
 
@@ -22,7 +21,7 @@ deploy、marketplace 登録、外部提出を許可しません。
 英語版の[正確な portal listing](SUBMISSION.md#exact-portal-listing-candidate)は
 現在の manifest をそのまま反映しています。主要値は次のとおりです。
 
-- package `adaptive-codex-orchestrator`、version `0.1.1`
+- package `adaptive-codex-orchestrator`、version `0.1.2`
 - display name `Adaptive Codex Orchestrator`
 - subtitle `Explicit bounded orchestration`
 - publisher `battle-doll`、category `Developer Tools`、license `MIT`

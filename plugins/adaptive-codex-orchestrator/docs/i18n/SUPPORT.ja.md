@@ -3,8 +3,7 @@
 [English](SUPPORT.md) · [한국어](SUPPORT.ko.md) · **日本語** ·
 [简体中文](SUPPORT.zh-CN.md) · [Русский](SUPPORT.ru.md)
 
-> 2026-08-29 確認: `0.1.0` は Published、リモートカタログでは
-> `GLOBAL` / `AVAILABLE` / `UNLISTED` です。`0.1.1` は未提出の更新候補です。
+> 2026-08-29 確認: `0.1.1` は Published です。`0.1.2` は未提出の更新候補です。
 > [GitHub Issues](https://github.com/battle-doll/adaptive-codex-orchestrator/issues)で
 > best-effort の一般 support を提供しますが、応答時間は保証しません。
 

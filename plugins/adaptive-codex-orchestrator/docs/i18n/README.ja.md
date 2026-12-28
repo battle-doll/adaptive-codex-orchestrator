@@ -8,17 +8,17 @@ Codex が限定された作業をいつ委任するかを明示的に制御で�
 レビューと安全な並列実行を維持します。すべての作業を自動でマルチエージェント
 化するものではなく、必要なときだけ委任を制御したい開発者向けです。
 
-> 公開状況（2026-08-29 確認）: [v0.1.0 は Published](https://chatgpt.com/plugins/plugins_6a86354985fc8191b33d2795e2851821)、
-> リモートカタログでは `GLOBAL` / `AVAILABLE` / `UNLISTED` です。初回公開日は
-> 不明です。v0.1.1 は未提出の更新候補です。
+> 公開状況（2026-08-29 確認）: [v0.1.1 は Published](https://chatgpt.com/plugins/plugins_6a86354985fc8191b33d2795e2851821) です。
+> リモートカタログの `GLOBAL` / `AVAILABLE` / `UNLISTED` は v0.1.0 の記録で、
+> v0.1.1 では再確認していません。v0.1.2 は未提出の更新候補です。
 
 ## インストールまたは使用
 
-- 正確な[公開済み v0.1.0 プラグインページ](https://chatgpt.com/plugins/plugins_6a86354985fc8191b33d2795e2851821)を
+- 正確な[公開済み v0.1.1 プラグインページ](https://chatgpt.com/plugins/plugins_6a86354985fc8191b33d2795e2851821)を
   開きます。`UNLISTED` はディレクトリ検索・閲覧面への掲載を意味しません。
 - `hooks/hooks.json` と `hooks/runtime.py` を確認し、下の source installation
   手順に従います。
-- この package source は v0.1.1 候補で、現在公開済みの package ではありません。
+- この package source は v0.1.2 候補で、現在公開済みの package ではありません。
 
 ## 試す
 

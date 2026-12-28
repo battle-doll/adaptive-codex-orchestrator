@@ -1,6 +1,19 @@
 # Validation Record
 
-## Local pre-submission snapshot
+## v0.1.2 update candidate recheck
+
+Date: **2026-12-28**, on Windows with Python 3.12.10
+
+- Unit and hook fixtures: **PASS**, 115 tests with 1 intentional skip.
+- Policy scenarios: **PASS**, all 31.
+- Package contract: **PASS**, 2,448 assertions.
+- Line endings: a CRLF `hooks/run_runtime.sh` is rejected by the release
+  builder, and the LF launcher builds reproducibly.
+
+The launcher was not run on macOS in this local recheck, and the installed
+plugin and skill validators were not rerun.
+
+## Local pre-submission snapshot for v0.1.1
 
 Date: **2026-08-29** (Asia/Seoul)
 
@@ -113,7 +126,7 @@ claim is present.
 ```text
 python -B plugins/adaptive-codex-orchestrator/scripts/build_release.py
 python -B plugins/adaptive-codex-orchestrator/scripts/validate_release_artifact.py \
-  plugins/adaptive-codex-orchestrator/dist/adaptive-codex-orchestrator-0.1.1.zip \
+  plugins/adaptive-codex-orchestrator/dist/adaptive-codex-orchestrator-<version>.zip \
   --trusted-source-root plugins/adaptive-codex-orchestrator \
   --require-sidecar
 ```

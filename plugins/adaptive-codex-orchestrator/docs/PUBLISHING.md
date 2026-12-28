@@ -2,14 +2,14 @@
 
 ## State model
 
-Verified on 2026-08-29: Adaptive Codex Orchestrator `0.1.0` is **Published** in
-OpenAI Platform. The remote catalog records `GLOBAL` / `AVAILABLE` with
+Verified on 2026-08-29: Adaptive Codex Orchestrator `0.1.1` is **Published** in
+OpenAI Platform. For `0.1.0`, the remote catalog recorded `GLOBAL` / `AVAILABLE` with
 discoverability `UNLISTED` at
 <https://chatgpt.com/plugins/plugins_6a86354985fc8191b33d2795e2851821>.
 The date of first publication is not established. `UNLISTED` does not mean the
 plugin appears in directory search or browse surfaces.
 
-Version `0.1.1` is an **unsubmitted update candidate**. Keep these states
+Version `0.1.2` is an **unsubmitted update candidate**. Keep these states
 distinct for that update:
 
 1. Source and policy pages are available on GitHub.
@@ -17,8 +17,8 @@ distinct for that update:
 3. OpenAI approves the submitted version.
 4. The developer separately selects **Publish**.
 
-Approval does not publish an update. The published state of v0.1.0 does not
-imply submission, approval, publication, or LISTED discoverability for v0.1.1.
+Approval does not publish an update. The published state of v0.1.1 does not
+imply submission, approval, publication, or LISTED discoverability for v0.1.2.
 Repository presence alone must not be presented as any of those states.
 
 This is an independent community project and must not imply OpenAI affiliation,
@@ -27,7 +27,7 @@ sponsorship, endorsement, or official status.
 ## Candidate metadata
 
 - [x] Package and manifest name: `adaptive-codex-orchestrator`
-- [x] Version: `0.1.1`
+- [x] Version: `0.1.2`
 - [x] Verified public developer identity used by existing listings:
       `battle-doll`
 - [x] Display name and subtitle satisfy the 30-character limits.
@@ -119,7 +119,7 @@ Immediately before the owner-authorized upload:
 7. Confirm the skill security scan has no unresolved finding.
 8. Select **Submit for Review** only with action-time owner confirmation.
 
-Do not select **Publish** for v0.1.1, even after approval, until the owner
+Do not select **Publish** for v0.1.2, even after approval, until the owner
 separately asks for publication after hands-on use.
 
 ## Post-approval, pre-publication

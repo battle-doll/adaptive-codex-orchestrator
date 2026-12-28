@@ -906,7 +906,7 @@ def validate_reviewer_cases(plugin_root: Path, validator: Validator) -> None:
         return
     validator.check(data.get("schema_version") == 1, "reviewer cases schema_version must be 1")
     validator.check(data.get("plugin") == PLUGIN_NAME, "reviewer cases plugin name is invalid")
-    validator.check(data.get("version") == "0.1.1", "reviewer cases version must be 0.1.1")
+    validator.check(data.get("version") == "0.1.2", "reviewer cases version must be 0.1.2")
     setup = data.get("shared_setup")
     validator.check(
         isinstance(setup, dict)
@@ -963,7 +963,7 @@ def validate_discovery_payload(data: Mapping[str, Any], validator: Validator) ->
 
     validator.check(data.get("schema_version") == "1.0", "discovery cases schema_version must be 1.0")
     validator.check(data.get("plugin") == PLUGIN_NAME, "discovery cases plugin name is invalid")
-    validator.check(data.get("version") == "0.1.1", "discovery cases version must be 0.1.1")
+    validator.check(data.get("version") == "0.1.2", "discovery cases version must be 0.1.2")
     validator.check(data.get("synthetic_only") is True, "discovery cases must be marked synthetic_only")
     validator.check(
         set(data) == {"schema_version", "plugin", "version", "synthetic_only", *expected_counts},

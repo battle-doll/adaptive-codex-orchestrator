@@ -7,16 +7,16 @@
 并保留父模型审查与安全并行执行。它面向希望按需控制委派的开发者，而不是把每个
 任务自动变成多代理工作流。
 
-> 发布状态（2026-08-29 已验证）：[v0.1.0 已 Published](https://chatgpt.com/plugins/plugins_6a86354985fc8191b33d2795e2851821)，
-> 远程目录记录为 `GLOBAL` / `AVAILABLE` / `UNLISTED`。首次发布日期未知。
-> v0.1.1 是尚未提交的更新候选版本。
+> 发布状态（2026-08-29 已验证）：[v0.1.1 已 Published](https://chatgpt.com/plugins/plugins_6a86354985fc8191b33d2795e2851821)。
+> 远程目录的 `GLOBAL` / `AVAILABLE` / `UNLISTED` 是 v0.1.0 的记录，未针对 v0.1.1
+> 重新确认。v0.1.2 是尚未提交的更新候选版本。
 
 ## 安装或使用
 
-- 打开准确的[已发布 v0.1.0 插件页面](https://chatgpt.com/plugins/plugins_6a86354985fc8191b33d2795e2851821)。
+- 打开准确的[已发布 v0.1.1 插件页面](https://chatgpt.com/plugins/plugins_6a86354985fc8191b33d2795e2851821)。
   `UNLISTED` 不代表会出现在目录搜索或浏览界面中。
 - 审查 `hooks/hooks.json` 和 `hooks/runtime.py` 后，再遵循下方源码安装步骤。
-- 此 package source 是 v0.1.1 候选版本，并非当前已发布的软件包。
+- 此 package source 是 v0.1.2 候选版本，并非当前已发布的软件包。
 
 ## 立即试用
 

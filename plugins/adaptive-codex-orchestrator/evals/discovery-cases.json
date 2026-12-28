@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "plugin": "adaptive-codex-orchestrator",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "synthetic_only": true,
   "direct": [
     {

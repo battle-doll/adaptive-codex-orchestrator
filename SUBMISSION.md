@@ -1,11 +1,12 @@
-# Plugin v0.1.1 Publication and Reviewer Record
+# Plugin Publication and Reviewer Record
 
 **English** · [한국어](plugins/adaptive-codex-orchestrator/docs/i18n/SUBMISSION.ko.md) ·
 [日本語](plugins/adaptive-codex-orchestrator/docs/i18n/SUBMISSION.ja.md) ·
 [简体中文](plugins/adaptive-codex-orchestrator/docs/i18n/SUBMISSION.zh-CN.md) ·
 [Русский](plugins/adaptive-codex-orchestrator/docs/i18n/SUBMISSION.ru.md)
 
-Prepared: **2026-08-29**
+Prepared: **2026-12-28** for the v0.1.2 update candidate, which is not yet
+submitted or published.
 
 Verified on 2026-08-29: v0.1.1 is **Published** in OpenAI Platform at
 <https://chatgpt.com/plugins/plugins_6a86354985fc8191b33d2795e2851821>.
@@ -15,10 +16,22 @@ remote-catalog discoverability field were not independently established.
 OpenAI's publication workflow is documented at
 <https://developers.openai.com/plugins/deploy/submission>.
 
-Files inside `plugins/adaptive-codex-orchestrator/` retain their pre-publication
-status wording because they are part of the deterministic release tree. This
-root record supersedes that wording only for current distribution status; the
-packaged bytes remain frozen at the validated v0.1.1 SHA-256 below.
+Files inside `plugins/adaptive-codex-orchestrator/` describe v0.1.2 as an update
+candidate because they are part of the deterministic release tree. This root
+record holds the current distribution status.
+
+## v0.1.2 update candidate artifact record
+
+- File: `adaptive-codex-orchestrator-0.1.2.zip`
+- Files: `91`
+- Compressed size: `270,426` bytes
+- Uncompressed size: `640,858` bytes
+- SHA-256: `c4605c30d6663c8259476058166f6e701182ddba3b5bd32aebbe39861157c3ea`
+
+Two builds were byte-identical, and the sidecar, safe archive inspection,
+trusted-source byte comparison, and isolated smoke import passed. Every text
+file in the archive uses LF line endings. Compressed bytes, and therefore the
+digest, can differ between zlib versions.
 
 ## Immutable published v0.1.0 artifact record
 
@@ -48,10 +61,14 @@ and the separate Publish action. A trustworthy portal download or digest was
 not available for an independent byte comparison with the uploaded artifact,
 and no live-host selector-success rate is inferred from publication.
 
-## v0.1.1 listing metadata
+Known issue: an installed v0.1.1 package was reported to contain a CRLF
+`hooks/run_runtime.sh`, so its lifecycle hooks fail on macOS and Linux
+([#2](https://github.com/battle-doll/adaptive-codex-orchestrator/issues/2)).
+
+## v0.1.2 listing metadata
 
 - Package: `adaptive-codex-orchestrator`
-- Version: `0.1.1`
+- Version: `0.1.2`
 - Type: skills-only Codex plugin with trusted local lifecycle hooks
 - Display name: `Adaptive Codex Orchestrator`
 - Subtitle: `Explicit bounded orchestration`
@@ -104,6 +121,13 @@ locale balance, and selection labels; no live-host or human semantic run is
 claimed.
 
 ## Release notes
+
+Fixes lifecycle hooks failing to start on macOS and Linux because the packaged
+launcher used CRLF line endings. Release validation now rejects shell scripts
+that contain carriage returns. The runtime parser, state schema, delegation
+policy, permissions, privacy, and network behavior are unchanged.
+
+### v0.1.1
 
 Discovery-focused patch update. It clarifies that explicit Korean or English
 orchestration controls—not merely parallelizable work—select the plugin, makes

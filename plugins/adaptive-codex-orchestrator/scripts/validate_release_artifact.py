@@ -27,7 +27,7 @@ import zipfile
 
 
 PACKAGE_NAME = "adaptive-codex-orchestrator"
-PACKAGE_VERSION = "0.1.1"
+PACKAGE_VERSION = "0.1.2"
 ARCHIVE_NAME = f"{PACKAGE_NAME}-{PACKAGE_VERSION}.zip"
 FIXED_ZIP_TIMESTAMP = (1980, 1, 1, 0, 0, 0)
 
@@ -404,6 +404,11 @@ def validate_archive(
             if markers:
                 raise ReleaseValidationError(
                     f"private absolute path in {relative!r}: {', '.join(markers)}"
+                )
+            if relative.endswith(".sh") and b"\r" in data:
+                raise ReleaseValidationError(
+                    f"shell script must use LF line endings: {relative!r}; "
+                    "rebuild from an LF checkout"
                 )
             if relative.endswith(".py"):
                 try:

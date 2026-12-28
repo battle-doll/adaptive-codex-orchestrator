@@ -3,6 +3,14 @@
 All notable changes to Adaptive Codex Orchestrator are recorded in the
 [plugin changelog](plugins/adaptive-codex-orchestrator/CHANGELOG.md).
 
+## [0.1.2] - Unreleased
+
+- Fixed CRLF line endings in the packaged `run_runtime.sh`, which stopped the
+  lifecycle hooks from starting on macOS and Linux (#2). Release validation now
+  rejects shell scripts that contain carriage returns.
+- Synchronized v0.1.2 version surfaces. v0.1.2 is not yet submitted or
+  published; v0.1.1 remains the published version.
+
 ## [0.1.1] - 2026-08-29
 
 - Reframed manifest, skill, and agent metadata around explicit Korean and

@@ -5,10 +5,9 @@
 
 검토일: **2026-08-29**
 
-상태: **v0.1.0은 Published 및 원격 카탈로그 `GLOBAL` / `AVAILABLE` /
-`UNLISTED`; v0.1.1은 아직 제출하지 않은 업데이트 후보**.
+상태: **v0.1.1은 Published; v0.1.2는 아직 제출하지 않은 업데이트 후보**.
 
-정확한 v0.1.0 페이지는
+정확한 v0.1.1 페이지는
 <https://chatgpt.com/plugins/plugins_6a86354985fc8191b33d2795e2851821>이며,
 최초 게시 날짜는 확인되지 않았습니다. LISTED 상태를 주장하지 않습니다.
 
@@ -22,7 +21,7 @@
 영문 [정확한 포털 목록 값](SUBMISSION.md#exact-portal-listing-candidate)은 현재
 manifest를 그대로 반영합니다. 핵심 값은 다음과 같습니다.
 
-- 패키지 `adaptive-codex-orchestrator`, 버전 `0.1.1`
+- 패키지 `adaptive-codex-orchestrator`, 버전 `0.1.2`
 - 표시 이름 `Adaptive Codex Orchestrator`
 - 부제 `Explicit bounded orchestration`
 - 게시자 `battle-doll`, 범주 `Developer Tools`, 라이선스 `MIT`

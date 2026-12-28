@@ -8,10 +8,10 @@
 
 ## 현재 상태
 
-2026-08-29 확인 결과 `0.1.0`은 OpenAI Platform에 Published 상태이고 원격
+2026-08-29 확인 결과 `0.1.1`은 OpenAI Platform에 Published 상태입니다. `0.1.0`에 대해 원격
 카탈로그는 `GLOBAL` / `AVAILABLE`, discoverability `UNLISTED`로 기록합니다:
 <https://chatgpt.com/plugins/plugins_6a86354985fc8191b33d2795e2851821>.
-최초 게시 날짜는 확인되지 않았습니다. `0.1.1`은 아직 제출하지 않은 업데이트
+최초 게시 날짜는 확인되지 않았습니다. `0.1.2`는 아직 제출하지 않은 업데이트
 후보이며, 저장소의 어떤 내용도 해당 업데이트의 제출·승인·게시·LISTED 상태를
 의미하지 않습니다.
 
