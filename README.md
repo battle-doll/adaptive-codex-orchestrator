@@ -19,11 +19,10 @@ delegation controls on demand—not automatic multi-agent routing for every task
   Exact-name search currently returns one public result.
 - Review the local hooks before trust; use the source installation steps below
   for Codex development.
-- This branch contains the source intended for published v0.1.1. Packaged files
-  retain their pre-publication status wording so the deterministic release tree
-  remains byte-identical to SHA-256 `06b1fe2b4b0b3c39ae14e2027447db37659fd205580e5f9e426dc2d03531c38a`;
-  this root README is the current distribution-status record. Actual selector
-  success across the 50 discovery prompts remains unmeasured.
+- This branch contains the v0.1.2 update candidate, which is not yet published.
+  It fixes the published v0.1.1 hook launcher failing on macOS and Linux
+  ([#2](https://github.com/battle-doll/adaptive-codex-orchestrator/issues/2)).
+  Actual selector success across the 50 discovery prompts remains unmeasured.
 
 ## Try it
 

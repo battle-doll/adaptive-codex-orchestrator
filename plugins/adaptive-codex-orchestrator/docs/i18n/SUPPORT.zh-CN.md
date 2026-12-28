@@ -3,8 +3,7 @@
 [English](SUPPORT.md) · [한국어](SUPPORT.ko.md) ·
 [日本語](SUPPORT.ja.md) · **简体中文** · [Русский](SUPPORT.ru.md)
 
-> 2026-08-29 已验证：`0.1.0` 已 Published，远程目录记录为
-> `GLOBAL` / `AVAILABLE` / `UNLISTED`。`0.1.1` 是尚未提交的更新候选版本。
+> 2026-08-29 已验证：`0.1.1` 已 Published。`0.1.2` 是尚未提交的更新候选版本。
 > [GitHub Issues](https://github.com/battle-doll/adaptive-codex-orchestrator/issues)
 > 提供尽力而为的一般支持，不承诺响应时间。
 

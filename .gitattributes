@@ -1,0 +1,5 @@
+# Release ZIPs package working-tree bytes, so every checkout must use LF.
+# A CRLF run_runtime.sh fails under POSIX sh (issue #2).
+* text=auto eol=lf
+*.sh text eol=lf
+*.png binary

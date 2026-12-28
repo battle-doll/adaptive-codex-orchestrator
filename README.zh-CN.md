@@ -16,10 +16,10 @@
 - 打开准确的[已发布 v0.1.1 插件页面](https://chatgpt.com/plugins/plugins_6a86354985fc8191b33d2795e2851821)。
   目前按完整名称搜索会返回一个公开结果。
 - 信任前请审查 hooks；Codex 源码开发安装请遵循下方步骤。
-- 此分支包含已发布 v0.1.1 对应的源代码。为保持与已验证 SHA-256
-  `06b1fe2b4b0b3c39ae14e2027447db37659fd205580e5f9e426dc2d03531c38a`
-  的字节一致性，软件包文件保留发布前的状态措辞；当前发布状态以本根 README
-  为准。全部 50 个 discovery 提示的实际 selector 成功率尚未测量。
+- 此分支包含尚未发布的 v0.1.2 更新候选版本，修复已发布 v0.1.1 的 hook 启动脚本在
+  macOS 和 Linux 上失败的问题
+  ([#2](https://github.com/battle-doll/adaptive-codex-orchestrator/issues/2))。
+  全部 50 个 discovery 提示的实际 selector 成功率尚未测量。
 
 ## 立即试用
 

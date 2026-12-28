@@ -3,7 +3,28 @@
 All notable changes to Adaptive Codex Orchestrator will be documented here.
 The project uses semantic versioning for public releases.
 
-## [0.1.1] - Unreleased
+## [0.1.2] - Unreleased
+
+### Fixed
+
+- Kept `hooks/run_runtime.sh` on LF line endings in every checkout, so release
+  archives built on Windows no longer ship a CRLF launcher that fails under
+  POSIX `sh` on macOS and Linux (#2).
+- Made release validation, and therefore the release builder, reject shell
+  scripts that contain carriage returns.
+
+### Changed
+
+- Bumped package, reviewer, release-builder, validator, CI, and submission
+  metadata to the v0.1.2 update candidate. The command parser, delegation
+  policy, state schema, permissions, privacy, and network behavior are
+  unchanged.
+
+### Publication status
+
+- v0.1.2 is an unsubmitted update candidate.
+
+## [0.1.1] - 2026-08-29
 
 ### Changed
 
@@ -23,7 +44,7 @@ The project uses semantic versioning for public releases.
 - Verified on 2026-08-29: v0.1.0 is Published in OpenAI Platform and the
   remote catalog records `GLOBAL` / `AVAILABLE` / `UNLISTED` at
   <https://chatgpt.com/plugins/plugins_6a86354985fc8191b33d2795e2851821>.
-- v0.1.1 is an unsubmitted update candidate. No LISTED status or performance
+- v0.1.1 was published on 2026-08-29. No LISTED status or performance
   improvement is claimed.
 
 ## [0.1.0] - 2026-08-19

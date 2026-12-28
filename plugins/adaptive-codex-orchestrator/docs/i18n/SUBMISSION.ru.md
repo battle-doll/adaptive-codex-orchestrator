@@ -5,10 +5,9 @@
 
 Дата проверки: **2026-08-29**
 
-Статус: **v0.1.0 опубликована и имеет в удалённом каталоге `GLOBAL` /
-`AVAILABLE` / `UNLISTED`; v0.1.1 — ещё не поданный кандидат на обновление**.
+Статус: **v0.1.1 опубликована; v0.1.2 — ещё не поданный кандидат на обновление**.
 
-Точная страница v0.1.0:
+Точная страница v0.1.1:
 <https://chatgpt.com/plugins/plugins_6a86354985fc8191b33d2795e2851821>.
 Дата первой публикации неизвестна; статус LISTED не заявляется.
 
@@ -22,7 +21,7 @@
 [Точные значения portal listing](SUBMISSION.md#exact-portal-listing-candidate) в
 английской версии дословно отражают текущий manifest. Основные значения:
 
-- package `adaptive-codex-orchestrator`, version `0.1.1`
+- package `adaptive-codex-orchestrator`, version `0.1.2`
 - display name `Adaptive Codex Orchestrator`
 - subtitle `Explicit bounded orchestration`
 - publisher `battle-doll`, category `Developer Tools`, license `MIT`

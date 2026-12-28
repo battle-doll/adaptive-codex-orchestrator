@@ -5,10 +5,9 @@
 
 Review date: **2026-08-29**
 
-Status: **v0.1.0 Published and remote-catalog `GLOBAL` / `AVAILABLE` /
-`UNLISTED`; v0.1.1 is an unsubmitted update candidate**.
+Status: **v0.1.1 Published; v0.1.2 is an unsubmitted update candidate**.
 
-Exact v0.1.0 plugin page:
+Exact v0.1.1 plugin page:
 <https://chatgpt.com/plugins/plugins_6a86354985fc8191b33d2795e2851821>.
 The first publication date is unknown. No LISTED status is claimed.
 
@@ -25,7 +24,7 @@ the then-current official portal schema immediately before submission.
 | Field | Manifest-recorded candidate value |
 | --- | --- |
 | Package | `adaptive-codex-orchestrator` |
-| Version | `0.1.1` |
+| Version | `0.1.2` |
 | Type | `Skills-only Codex plugin with trusted local lifecycle hooks` |
 | Display name | `Adaptive Codex Orchestrator` |
 | Subtitle / short description | `Explicit bounded orchestration` |

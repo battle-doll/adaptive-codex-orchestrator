@@ -5,10 +5,9 @@
 
 审核日期：**2026-08-29**
 
-状态：**v0.1.0 已 Published，远程目录为 `GLOBAL` / `AVAILABLE` /
-`UNLISTED`；v0.1.1 是尚未提交的更新候选版本**。
+状态：**v0.1.1 已 Published；v0.1.2 是尚未提交的更新候选版本**。
 
-准确的 v0.1.0 页面为
+准确的 v0.1.1 页面为
 <https://chatgpt.com/plugins/plugins_6a86354985fc8191b33d2795e2851821>。
 首次发布日期未知，不声称具有 LISTED 状态。
 
@@ -21,7 +20,7 @@ marketplace 注册或外部提交。
 英文版的[准确门户列表值](SUBMISSION.md#exact-portal-listing-candidate)逐项反映当前
 manifest。关键值如下：
 
-- 包 `adaptive-codex-orchestrator`，版本 `0.1.1`
+- 包 `adaptive-codex-orchestrator`，版本 `0.1.2`
 - 显示名称 `Adaptive Codex Orchestrator`
 - 副标题 `Explicit bounded orchestration`
 - 发布者 `battle-doll`，类别 `Developer Tools`，许可证 `MIT`

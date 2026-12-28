@@ -3,8 +3,7 @@
 **English** · [한국어](SUPPORT.ko.md) · [日本語](SUPPORT.ja.md) ·
 [简体中文](SUPPORT.zh-CN.md) · [Русский](SUPPORT.ru.md)
 
-> Verified 2026-08-29: `0.1.0` is Published and remote-catalog
-> `GLOBAL` / `AVAILABLE` / `UNLISTED`. Version `0.1.1` is an unsubmitted update
+> Verified 2026-08-29: `0.1.1` is Published. Version `0.1.2` is an unsubmitted update
 > candidate. [GitHub Issues](https://github.com/battle-doll/adaptive-codex-orchestrator/issues)
 > provides best-effort general support with no response-time commitment.
 

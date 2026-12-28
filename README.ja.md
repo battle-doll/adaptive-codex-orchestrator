@@ -18,11 +18,10 @@ Codex が限定された作業をいつ委任するかを明示的に制御で�
 - 正確な[公開済み v0.1.1 プラグインページ](https://chatgpt.com/plugins/plugins_6a86354985fc8191b33d2795e2851821)を
   開きます。完全一致の名前検索では現在、公開結果が 1 件返ります。
 - trust 前に hooks を確認し、Codex 開発用の source installation は下の手順に従います。
-- この branch には公開済み v0.1.1 用の source が含まれます。package files は
-  検証済み SHA-256 `06b1fe2b4b0b3c39ae14e2027447db37659fd205580e5f9e426dc2d03531c38a`
-  との byte identity を保つため公開前の状態表現を維持し、現在の配布状態はこの
-  root README が記録します。50 件の discovery prompts に対する実際の selector
-  成功率は未測定です。
+- この branch には未公開の v0.1.2 更新候補が含まれます。公開済み v0.1.1 の hook
+  launcher が macOS と Linux で失敗する問題を修正します
+  ([#2](https://github.com/battle-doll/adaptive-codex-orchestrator/issues/2))。
+  50 件の discovery prompts に対する実際の selector 成功率は未測定です。
 
 ## 試す
 

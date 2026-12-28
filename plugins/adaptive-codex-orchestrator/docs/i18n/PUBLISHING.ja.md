@@ -8,10 +8,10 @@
 
 ## 現在の状態
 
-2026-08-29 確認: `0.1.0` は OpenAI Platform で Published、リモート
-カタログでは `GLOBAL` / `AVAILABLE`、discoverability `UNLISTED` です:
+2026-08-29 確認: `0.1.1` は OpenAI Platform で Published です。`0.1.0` の記録では、リモート
+カタログは `GLOBAL` / `AVAILABLE`、discoverability `UNLISTED` です:
 <https://chatgpt.com/plugins/plugins_6a86354985fc8191b33d2795e2851821>。
-初回公開日は確認できません。`0.1.1` は未提出の更新候補であり、この
+初回公開日は確認できません。`0.1.2` は未提出の更新候補であり、この
 repository は更新の提出、承認、公開、LISTED 状態を意味しません。
 
 本プロジェクトは独立した community tool であり、OpenAI の提携・後援・
